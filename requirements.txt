@@ -1,0 +1,4 @@
+asyncio==3.4.3
+telepot==12.7
+fdb==2.0.1
+numpy==1.16.2
